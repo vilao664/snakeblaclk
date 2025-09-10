@@ -1,0 +1,31 @@
+body {
+  margin: 0;
+  background: linear-gradient(to bottom, #1e1e1e, #000);
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 10px;
+  font-size: 28px;
+}
+
+#score {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+canvas {
+  background-color: #222;
+  border: 3px solid #0f0;
+  border-radius: 10px;
+  touch-action: none;
+}
